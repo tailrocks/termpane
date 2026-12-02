@@ -22,6 +22,27 @@
   "branchConcurrentLimit": 4,
   "commitBody": "Signed-off-by: Renovate Bot <renovate@whitesourcesoftware.com>",
   "recreateWhen": "always",
+  "packageRules": [
+    {
+      "description": "velnor-gen owns these generated workflows; update their source configuration instead of the generated files.",
+      "matchManagers": ["github-actions"],
+      "matchFileNames": [
+        ".github/workflows/ci.yml",
+        ".github/workflows/rust-cache-trim.yml"
+      ],
+      "enabled": false
+    },
+    {
+      "description": "pin-helper owns both platform-specific velnor-gen pins in mise.toml.",
+      "matchManagers": ["mise"],
+      "matchFileNames": ["/^mise[.]toml$/"],
+      "matchDepNames": [
+        "github:tailrocks/velnor-new",
+        "cargo:https://github.com/tailrocks/velnor-new"
+      ],
+      "enabled": false
+    }
+  ],
   "lockFileMaintenance": {
     "enabled": true,
     "schedule": [
