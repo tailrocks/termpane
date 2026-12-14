@@ -12,8 +12,7 @@ use termpane::DamageGrid;
 
 fn text(grid: &DamageGrid, row: u16, col: u16) -> String {
     grid.cell(row, col)
-        .map(|cell| cell.contents().to_owned())
-        .unwrap_or_default()
+        .map_or_default(|cell| cell.contents().to_owned())
 }
 
 #[test]
