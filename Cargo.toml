@@ -80,7 +80,7 @@ criterion = { version = "=0.8.2", features = ["html_reports"] }
 dhat = "=0.3.3"
 proptest = "1.12.0"
 ratatui-core = "=0.1.2"
-serde_json = "=1.0.154"
+serde_json = "=1.0.157"
 
 [[bench]]
 name = "present_frame"
