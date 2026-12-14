@@ -296,7 +296,7 @@
     }
   },
   "manifests": {
-    "Cargo.toml": "6c8d53cbdb5af78bf92382d30e2bc9a4bf7b64157506b1465d6e4aee8f9094fa",
+    "Cargo.toml": "57c77bb55b4a6ed9dcde3cc7efbe9d2266e0d194220820e05ce136c5d0b15d03",
     "fuzz/Cargo.toml": "6207fc7ccf75a4a12da5a7e53119cc1c74f385758b7d9dd0e44f0ef14d9f4120"
   },
   "layout": "047f4b9d7ef554aeb829c5a2d39a59f02631f036d8e4bba2c58e00ca196b3bc1"
