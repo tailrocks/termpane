@@ -1,2 +1,4 @@
 Cargo.toml	termpane	Cargo.toml
 clippy.toml	termpane	Cargo.toml
+clippy.toml	termpane-fuzz	fuzz/Cargo.toml
+fuzz/Cargo.toml	termpane-fuzz	fuzz/Cargo.toml
