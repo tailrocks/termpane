@@ -132,8 +132,7 @@ fn cell_text(grid: &DamageGrid, row: u16, col: u16) -> String {
     let (rows, _) = grid.size();
     let view = grid.scrollback_view(0, rows);
     view.cell(row, col)
-        .map(|c| c.contents().to_owned())
-        .unwrap_or_default()
+        .map_or_default(|c| c.contents().to_owned())
 }
 
 fn first_col_text(grid: &DamageGrid, rows: u16) -> Vec<String> {

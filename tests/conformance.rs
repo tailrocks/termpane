@@ -211,10 +211,6 @@ impl ScreenSnapshot {
 // DamageGrid adapter (owned model)
 // ---------------------------------------------------------------------------
 
-#[expect(
-    clippy::panic,
-    reason = "conformance adapter must fail tests with the exact out-of-bounds grid cell"
-)]
 fn snapshot_damagegrid(grid: &DamageGrid) -> ScreenSnapshot {
     let (rows, cols) = grid.size();
     let (cursor_row, cursor_col) = grid.cursor_position();
@@ -494,10 +490,6 @@ fn sanity_interleaved_sgr_and_movement() {
 // Fixture-based corpus tests
 // ---------------------------------------------------------------------------
 
-#[expect(
-    clippy::panic,
-    reason = "fixture corpus decoder must fail tests with the exact malformed fixture path"
-)]
 fn decode_vt_fixture(contents: &str, fixture_path: &Path) -> Vec<u8> {
     let mut bytes = Vec::new();
     let mut chars = contents.chars().peekable();
@@ -526,10 +518,6 @@ fn decode_vt_fixture(contents: &str, fixture_path: &Path) -> Vec<u8> {
     bytes
 }
 
-#[expect(
-    clippy::panic,
-    reason = "fixture corpus reader must fail tests with the exact unreadable fixture path"
-)]
 fn fixture_bytes(fixture_path: &Path) -> Vec<u8> {
     let raw = std::fs::read(fixture_path)
         .unwrap_or_else(|e| panic!("failed to read fixture {}: {e}", fixture_path.display()));
@@ -544,10 +532,6 @@ fn fixture_bytes(fixture_path: &Path) -> Vec<u8> {
     }
 }
 
-#[expect(
-    clippy::panic,
-    reason = "asciinema corpus decoder must fail tests with the exact malformed fixture path"
-)]
 fn cast_output_bytes(raw: &[u8], fixture_path: &Path) -> Vec<u8> {
     let text = std::str::from_utf8(raw)
         .unwrap_or_else(|e| panic!("{} is not valid UTF-8: {e}", fixture_path.display()));
