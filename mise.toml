@@ -12,8 +12,8 @@ rust = { version = "1.100.1", profile = "minimal", components = [
   "x86_64-unknown-linux-gnu",
 ], mr_boxington = true }
 mr-boxington = { version = "v1.32.0", workflow = "release.yml@refs/heads/main" }
-hk = "2.16.0"
-"aqua:nextest-rs/nextest/cargo-nextest" = "0.9.151"
+hk = "2.18.0"
+"aqua:nextest-rs/nextest/cargo-nextest" = "0.9.154"
 "aqua:EmbarkStudios/cargo-deny" = "0.22.3"
 jactionlint = "2.7.2"
 shellcheck = "0.12.0"
@@ -23,7 +23,7 @@ shellcheck = "0.12.0"
 # (not a glob `asset_pattern`) keeps the asset choice arch-aware: a glob locks
 # the x86_64 archive into the linux-arm64 slots of mise.lock.
 # Bump both with `velnor-gen pin-helper <version>`.
-"github:tailrocks/velnor-new" = { version = "tools-v0.1.116", matching = "velnor-gen", os = ["linux"] }
+"github:tailrocks/velnor-new" = { version = "tools-v0.1.141", matching = "velnor-gen", os = ["linux"] }
 "cargo:https://github.com/tailrocks/velnor-new" = { version = "rev:5e3c38d6eca734106e0f2b0e677f9191be26c012", crate = "velnor-gen", os = ["macos"] }
 
 [settings]
