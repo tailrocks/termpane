@@ -256,6 +256,12 @@
               "source": "benches/scroll_throughput.rs",
               "requires_features": false
             }
+          ],
+          "features": [
+            "default",
+            "dhat-heap",
+            "process",
+            "pty"
           ]
         }
       ]
